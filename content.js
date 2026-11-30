@@ -2,84 +2,84 @@ window.CONCEPT_MONTHS = [
   {
     month: "2026-11",
     label: "November 2026",
-    state: "provisional",
-    note: "The month is open. Selection favors concepts that put empirical feedback, public verification, or new internal computation into the agent loop.",
+    state: "archived",
+    note: "The month is closed. Selection favors systems that move beyond model output into physical experiments, machine-checked software, and new hardware resources.",
     concepts: [
       {
         rank: 1,
-        concept: "Lab-in-the-loop agentic discovery",
-        contributor: "Google Research · Google DeepMind · Stanford University",
-        published: "16–23 Oct 2026",
-        status: "Provisional",
-        thesis: "A scientific agent becomes a learning system only when the experiment sits inside the loop: propose candidates, run the assay, diagnose failure, and let measured feedback change the next round.",
-        whyNow: "Google's aptamer study ran roughly 4,400 constructs through three design–test–improve cycles; new-candidate hit rates reached 42.1% for α-thrombin and 33.5% for myoglobin while the agent diagnosed cross-reactivity and recovered specificity. The companion VERID system adds a live semantic digital twin, dry runs, safety checks, and trace logs for physical execution; results remain a controlled biomolecular sandbox, not a general autonomous lab.",
+        concept: "AI-native wet-lab control",
+        contributor: "Shanghai Jiao Tong University · Yuanzi Zhishu Technology",
+        published: "04 Nov 2026",
+        status: "Emerging",
+        thesis: "An AI scientist becomes an experimental system when language intent, instrument control, safety checks, and measured outcomes share one loop: the lab is part of the agent's environment, not a separate service.",
+        whyNow: "AutoDNA coordinated more than 20 instrument types and over 11,000 experimental operations, including an end-to-end DNA-storage task, while its agents planned, executed, interpreted, and iterated experiments. The result is an AI-native lab substrate, but it remains bounded by one laboratory's protocols, maintenance, and exception handling.",
         links: [
           {
             role: "Origin",
-            title: "Grounding AI agents in biological reality: Building blocks for autonomous wet labs",
-            url: "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/"
+            title: "An AI-native experimental laboratory for autonomous biomolecular operations",
+            url: "https://www.nature.com/articles/s41586-026-11228-6"
           },
           {
             role: "Proof",
-            title: "Aptamers as a sandbox for lab-in-the-loop agentic molecular discovery",
-            url: "https://arxiv.org/abs/2610.24806"
+            title: "AutoDNA source code and experimental protocols",
+            url: "https://github.com/IPADS-X/AutoDNA"
           },
           {
             role: "Context",
-            title: "Semantic Representation for Agentic Self-Play in Automated Laboratories",
-            url: "https://arxiv.org/abs/2610.32755"
+            title: "AI lab's autonomous experiments shift biology into new phase",
+            url: "https://www.nature.com/articles/d41586-026-03270-1"
           }
         ]
       },
       {
         rank: 2,
-        concept: "Open research artifacts",
-        contributor: "OpenAI · internal frontier model · academic shepherds",
-        published: "06–26 Oct 2026",
-        status: "Provisional",
-        thesis: "A frontier research model's output can be released as raw research data: manuscripts, selected reasoning summaries, and formal artifacts that an external community can inspect, explain, and extend.",
-        whyNow: "OpenAI's 6 October release placed a large corpus of AI-generated manuscripts in a versioned GitHub repository with Lean formalizations and acquisition details; its 26 October release added external academic shepherds for new math, complexity, and physics results. The claims are not settled—the repository says not all results are formalized and the ETH manuscript remains under review—so the breakthrough is the disclosure-and-verification loop, not a certified theorem.",
+        concept: "Proof-carrying production software",
+        contributor: "Google DeepMind · Google Research",
+        published: "10 Nov 2026",
+        status: "Emerging",
+        thesis: "Formal verification can move from isolated libraries to deployed machine code when an agent searches the implementation, specification, and proof together: software leaves the loop with a certificate, not only a test result.",
+        whyNow: "AlphaProof Code formalized key correctness and security properties of the full Signal protocol down to AArch64 machine code, producing roughly 6 million lines of Lean and catching seeded bugs in the implementation. The artifact covers selected properties under explicit assumptions, not every behavior of Signal, but it makes proof-carrying production software a practical engineering target.",
         links: [
           {
             role: "Origin",
-            title: "Sharing AI progress in mathematics",
-            url: "https://openai.com/index/sharing-ai-progress-in-mathematics/"
+            title: "Introducing AlphaProof Code",
+            url: "https://deepmind.google/blog/introducing-alphaproof-code/"
           },
           {
             role: "Proof",
-            title: "OpenAI math repository: manuscripts, reasoning summaries, and Lean artifacts",
-            url: "https://github.com/openai/math"
+            title: "Code verification artifacts for AlphaProof Code",
+            url: "https://github.com/google-deepmind/code-verification"
           },
           {
             role: "Context",
-            title: "Working with academic communities to build scientific understanding",
-            url: "https://openai.com/index/building-scientific-understanding-with-academic-communities/"
+            title: "Formal verification of the Signal protocol",
+            url: "https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf"
           }
         ]
       },
       {
         rank: 3,
-        concept: "Hybrid reasoning agents",
-        contributor: "Stanford University · UIUC · Together AI · Meta",
-        published: "13 Oct 2026",
-        status: "Provisional",
-        thesis: "An agent can think in a continuous latent space and switch to text only when it must call a tool or communicate: one generation can combine cheap private computation with inspectable external action.",
-        whyNow: "HybridAgent combines a HybridLink, shared working memory, HybridSFT, and HybridRL; across 11 benchmarks the authors report 10.4% higher performance, 35.5–54.7% fewer tokens, and 2.7–3.7× lower cost than compared systems. The code and 14B/8B checkpoints are public, but the numbers are one paper's evaluation and latent readouts do not make the internal computation fully transparent.",
+        concept: "Cultivated quantum resources",
+        contributor: "Google Quantum AI · academic collaborators",
+        published: "15 Oct 2026",
+        status: "Emerging",
+        thesis: "Fault-tolerant quantum computing needs more than error correction: a processor can consume many noisy magic states to cultivate a smaller supply of high-fidelity states, turning an expensive resource into a manufacturable one.",
+        whyNow: "Google's Willow experiment reported 99.99% fidelity for a cultivated magic state and a 40× error reduction over its best input, crossing the 99% threshold the paper identifies for scalable protocols. The experiment is a hardware milestone, not a universal fault-tolerant computer, but it changes the resource pipeline future quantum algorithms depend on.",
         links: [
           {
             role: "Origin",
-            title: "Hybrid Reasoning Agents",
-            url: "https://arxiv.org/abs/2610.18861"
+            title: "Magic-state cultivation on a superconducting quantum processor",
+            url: "https://www.science.org/doi/10.1126/science.aee7961"
           },
           {
             role: "Proof",
-            title: "HybridAgent implementation",
-            url: "https://github.com/togethercomputer/HybridAgent"
+            title: "Magic-state cultivation experiment record",
+            url: "https://pubmed.ncbi.nlm.nih.gov/42879532/"
           },
           {
             role: "Context",
-            title: "HybridAgent-14B-Agentic checkpoint",
-            url: "https://huggingface.co/togethercomputer/HybridAgent-14B-Agentic"
+            title: "Cultivating magic states for quantum computing",
+            url: "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/magic-state-cultivation-quantum-computing/"
           }
         ]
       }
@@ -88,15 +88,15 @@ window.CONCEPT_MONTHS = [
   {
     month: "2026-10",
     label: "October 2026",
-    state: "provisional",
-    note: "The month is open. Selection favors concepts that change the unit of progress—from machine-checkable discovery to continuous representation and distributed physical inference.",
+    state: "archived",
+    note: "The month is closed. Selection favors concepts that change the unit of progress—from machine-checkable discovery to continuous representation and distributed physical inference.",
     concepts: [
       {
         rank: 1,
         concept: "Machine-generated mathematical proof",
         contributor: "OpenAI · internal research system",
         published: "08 Sep 2026",
-        status: "Provisional",
+        status: "Emerging",
         thesis: "AI systems can now propose research-grade mathematical constructions and leave a machine-checkable artifact: the useful unit is not a fluent explanation but a proof that formal tools can inspect.",
         whyNow: "OpenAI shared a 166-page finite-time blowup construction for the forced three-dimensional incompressible Navier–Stokes equations together with Lean certificates, targeting alternatives C and D in the Clay formulation. It is a new discovery-and-verification loop, but OpenAI explicitly does not claim the Millennium Prize and independent mathematical scrutiny remains essential.",
         links: [
@@ -122,7 +122,7 @@ window.CONCEPT_MONTHS = [
         concept: "Continuous multimodal modeling",
         contributor: "Huazhong University of Science and Technology · Beijing Jiaotong University · Horizon Robotics",
         published: "30 Sep 2026",
-        status: "Provisional",
+        status: "Emerging",
         thesis: "Language and images can share one continuous generative process without forcing vision into tokens or splitting modalities into incompatible objectives: represent both as ordered continuous hyperchunks and learn a single flow.",
         whyNow: "Multimodal Flow trains 0.6B–1.6B models with a chunk-causal flow backbone, reports competitive scores with 150B pretraining tokens, and releases code plus model weights. The architectural claim is unusually clean, but the paper is newly public and external reproduction is still pending.",
         links: [
