@@ -1,5 +1,91 @@
 window.CONCEPT_MONTHS = [
   {
+    month: "2026-12",
+    label: "December 2026",
+    state: "provisional",
+    note: "The month is open. Selection favors concepts that make internal reasoning trainable, move AI into production silicon, and give genetic variation a cell-specific context.",
+    concepts: [
+      {
+        rank: 1,
+        concept: "Mechanistic shaping",
+        contributor: "Goodfire · mechanistic alignment researchers",
+        published: "05 Nov 2026",
+        status: "Emerging",
+        thesis: "Alignment can specify the route a model uses, not just the answer it emits: expose internal concepts, penalize reliance on shortcuts or expression of unwanted behavior, and make ‘right for the right reasons’ part of training.",
+        whyNow: "Mechanistic Shaping uses internal representation directions as training signals across vision, medical imaging, and language models, reducing chest-X-ray shortcuts, sycophancy, and reward hacking while preserving task performance in the reported experiments. The method works at small-to-medium scale and often requires retraining probes after representations move, so it is a control primitive—not evidence that frontier alignment is solved.",
+        links: [
+          {
+            role: "Origin",
+            title: "Shaping and Monitoring Models Through Their Internal Representations",
+            url: "https://www.goodfire.com/research/mechanistic-shaping"
+          },
+          {
+            role: "Proof",
+            title: "Mechanistic shaping technical paper",
+            url: "https://arxiv.org/abs/2611.07071"
+          },
+          {
+            role: "Context",
+            title: "Training a Misaligned Reward Seeker",
+            url: "https://alignment.anthropic.com/2026/reward-seeker/"
+          }
+        ]
+      },
+      {
+        rank: 2,
+        concept: "AI-designed production silicon",
+        contributor: "OpenAI · AMD · Synopsys",
+        published: "18 Nov 2026",
+        status: "Emerging",
+        thesis: "The model is entering the hardware design loop as an RTL engineer: generate and optimize circuits, use EDA tools to preserve behavior, measure power-performance-area, and feed working silicon back into the model–system stack.",
+        whyNow: "OpenAI reports model-authored RTL improvements on Jalapeño that were validated in silicon and up to 14% PPA gains on selected AMD GPU blocks, with some changes sent to manufacturing. The result is a co-design loop across model, compiler, chip, memory, and network, but the gains are reported by the builder and apply to selected blocks rather than a fully autonomous chip designer.",
+        links: [
+          {
+            role: "Origin",
+            title: "Advancing chip design with OpenAI models",
+            url: "https://openai.com/index/advancing-chip-design-with-our-models/"
+          },
+          {
+            role: "Proof",
+            title: "Jalapeño’s first results show industry-leading speed and efficiency in AI inference",
+            url: "https://openai.com/index/jalapeno-first-results/"
+          },
+          {
+            role: "Context",
+            title: "OpenAI and Synopsys announce GPT-Synopsys",
+            url: "https://news.synopsys.com/2026-09-30-OpenAI-and-Synopsys-Announce-GPT-Synopsys-Frontier-Intelligence-to-Revolutionize-Chip-Design?tags=SocialMedia"
+          }
+        ]
+      },
+      {
+        rank: 3,
+        concept: "Cell-contextual genome modeling",
+        contributor: "Google DeepMind · Human Cell Atlas collaborators",
+        published: "11 Nov 2026",
+        status: "Emerging",
+        thesis: "Variant interpretation should be conditioned on the cell that reads the DNA: combine a long sequence with a tissue, cell type, or state, then predict regulatory consequences instead of treating the genome as one context-free program.",
+        whyNow: "AlphaGenome 2 trains on more than 100 million cell profiles across 68 tissues, identifies nearly twice as many gene-expression-linked variants as its predecessor in specific cell types, and can adapt to unseen single-cell states without fine-tuning. It is a preprint and an API, not a clinical diagnostic or causal proof, but it turns cell atlases into a predictive layer for genetics.",
+        links: [
+          {
+            role: "Origin",
+            title: "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+            url: "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/"
+          },
+          {
+            role: "Proof",
+            title: "AlphaGenome 2 technical paper",
+            url: "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/alphagenome-2.pdf"
+          },
+          {
+            role: "Context",
+            title: "DeepMind’s ultra-powerful AI for genome mapping wows scientists",
+            url: "https://www.nature.com/articles/d41586-026-03673-0"
+          }
+        ]
+      }
+    ]
+  },
+  {
     month: "2026-11",
     label: "November 2026",
     state: "archived",
